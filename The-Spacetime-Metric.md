@@ -7,7 +7,7 @@ In G.R.M, it is implemented as a 2-D array of numbers with several prepackaged f
 
 ```cs
 struct Metric:
-    [4,4] components
+    float[4,4] components
     float sqLength(Vector4 4-vector)
     float absLength(Vector4 4-vector)
     float Dot(Vector4 4-vector-a, Vector4 4-vector-b)```
