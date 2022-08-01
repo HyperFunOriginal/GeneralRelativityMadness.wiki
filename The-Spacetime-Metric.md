@@ -5,7 +5,8 @@ In G.R.M, it is implemented as a 2-D array of numbers with several prepackaged f
 * The line element dS² (the "true" length of a vector locally)
 * The absolute length (returns sqrt(||dS²||))
 
-```struct Metric:
+```cs
+struct Metric:
     [4,4] components
     float sqLength(Vector4 4-vector)
     float absLength(Vector4 4-vector)
