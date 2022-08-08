@@ -7,9 +7,8 @@ In G.R.M, it is implemented as a 2-D array of numbers with several prepackaged f
 * The line element dS² (the "true" length of a vector locally)
 * The absolute length (returns sqrt(||dS²||))
 
-```cs
-struct Metric:
-    float[4,4] components
-    float sqLength(Vector4 4-vector)
-    float absLength(Vector4 4-vector)
-    float Dot(Vector4 4-vector-a, Vector4 4-vector-b)```
+## Metric struct:
+- float[4,4] components => Metric components (<dXμ, dXν>).
+- float sqLength(Vector4 4-vector) => Returns the square of the "true length" of a vector with components dXμ.
+- float absLength(Vector4 4-vector) => Returns the absolute magnitude of the "true length" of a vector with components dXμ.
+- float Dot(Vector4 4-vector-a, Vector4 4-vector-b) => Returns the inner product of 2 vectors.
