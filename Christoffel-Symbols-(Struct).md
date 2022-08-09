@@ -11,4 +11,14 @@ Such a change can also be expressed in terms of derivatives of the [Metric Tenso
 
 ### Within G.R.M, the Christoffel struct contains:
 - 4x4x4 float array of components in the pseudo tensor corresponding to christoffel[alpha direction, mu vector, nu direction]
-- Christoffel(Metric[] neighbours, Metric curr, float del) => `neighbours` = neighbouring values of the metric tensor around a position, inching by dx in t, x, y, and z direction. `curr` = the current metric at position. `del` = your dx.
+- Christoffel(Metric[] neighbours, Metric curr, float del) => `neighbours` = neighbouring values of the metric tensor around a position, inching by dx (`del`) in t, x, y, and z direction. `curr` = the current metric at position. `del` = your dx.
+
+### Constructor Example:
+```cs
+Metric currentMetric = spacetime.GetMetric(position);
+Metric[] derivatives = new Metric[4];
+derivatives[0] = spacetime.GetMetric(position + new Vector4(0,0,0,0.01f)); // dW = 0.01;
+derivatives[1] = spacetime.GetMetric(position + new Vector4(0.01f,0,0,0)); // dX = 0.01;
+derivatives[2] = spacetime.GetMetric(position + new Vector4(0,0.01f,0,0)); // dY = 0.01;
+derivatives[3] = spacetime.GetMetric(position + new Vector4(0,0,0.01f,0)); // dZ = 0.01;
+Christoffel symbols = new Christoffel(derivatives, currentMetric, 0.01f); // Instantiation.```
