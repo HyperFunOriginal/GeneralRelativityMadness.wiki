@@ -1,3 +1,4 @@
+### In General Relativity:
 The spacetime metric _(Or just metric)_ is a tool used in differential geometry and General Relativity to convert coordinate lengths to "true" or proper lengths and times.
 
 It determines the structure of spacetime locally with respect to the chosen coordinate system.
