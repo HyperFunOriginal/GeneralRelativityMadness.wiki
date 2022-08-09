@@ -1,4 +1,5 @@
 ## The Object class is the main class that implements objects moving through curved spacetime.
+   ![image](https://user-images.githubusercontent.com/56345030/183711279-203dce12-19bd-465a-a3a7-5bd653c467a0.png)
 
 
 All objects can either follow time-like paths or light-like paths. (Moving through space with dS²/dt < 0 is illegal and can break causality. 
