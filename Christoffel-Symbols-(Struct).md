@@ -11,5 +11,4 @@ Such a change can also be expressed in terms of derivatives of the [Metric Tenso
 
 ### Within G.R.M, the Christoffel struct contains:
 - 4x4x4 float array of components in the pseudo tensor corresponding to christoffel[alpha direction, mu vector, nu direction]
-- Christoffel(Metric[] neighbours, Metric curr, float del) => 
-{ neighbours = neighbouring values of the metric tensor around a position, inching by dx in t, x, y, and z direction. curr = the current metric at position. del = your dx. }
+- Christoffel(Metric[] neighbours, Metric curr, float del) => `neighbours` = neighbouring values of the metric tensor around a position, inching by dx in t, x, y, and z direction. `curr` = the current metric at position. `del` = your dx.
