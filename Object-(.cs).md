@@ -21,7 +21,7 @@ Enable such paradoxes at your own risk in a Spacetime component.)
 
 - ProperTimeTick() (>void) => What should be done per 2 proper time units.
 - GetCurvatureAround() (>RicciTensors) => Calculate the local spatio-temporal curvature of the space inhabited by this object.
-
+- Instantiate(Object a, Vector4 spacetimePos, Vector4 spacetimeVel, Quaternion rotation) (>void) => Instantiates an object with **spacetime-coordinate** position `spacetimePos`, **cartesian** 4-velocity spacetimeVel and rotation `rotation`.
 ### Methods that must call base.InsertMethodName() when overriding.
 - Start() (>void) => Initialises the properties of objects. Call before anything else.
 - Update() (>void) => Iterates and calculates the path of objects. Must be called before anything else.
